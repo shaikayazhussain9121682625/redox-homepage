@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Redox - Creative Digital Agency specializing in web design, branding, mobile apps, and digital marketing">
+    <meta name="keywords" content="digital agency, web design, branding, mobile apps, marketing">
+    <meta name="author" content="Redox Agency">
+    <title>Redox - Creative Agency & Portfolio</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Theme Toggle -->
+    <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Mobile Menu Toggle -->
+    <button id="mobileToggle" class="mobile-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#home" class="logo">Redox</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#team" class="nav-link">Team</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">Award Winning Agency</div>
+                <h1 class="hero-title">
+                    We Create <span class="accent">Exceptional</span><br>
+                    Digital <span class="accent">Experiences</span>
+                </h1>
+                <p class="hero-text">Crafting innovative solutions with pixel-perfect design and cutting-edge technology for forward-thinking brands.</p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">View Portfolio</a>
+                    <a href="#contact" class="btn btn-secondary">Start Project</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="counter" data-target="250">0</span>+
+                        <span>Projects</span>
+                    </div>
+                    <div class="stat">
+                        <span class="counter" data-target="98">0</span>%
+                        <span>Satisfaction</span>
+                    </div>
+                    <div class="stat">
+                        <span class="counter" data-target="50">0</span>+
+                        <span>Awards</span>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-hint">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Redox Agency</h2>
+                <p class="section-subtitle">Transforming visions into digital masterpieces with strategic creativity.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Why Choose Us?</h3>
+                    <p>We are a full-service digital agency combining cutting-edge design with strategic thinking to deliver exceptional results. Our team of experts is dedicated to bringing your vision to life with innovative solutions tailored to your unique needs.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            Full-Stack Development
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            UI/UX Excellence
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            24/7 Support
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            Agile Methodology
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <span>5+</span>
+                        Years Experience
+                    </div>
+                    <div class="stat-card">
+                        <span>500+</span>
+                        Happy Clients
+                    </div>
+                    <div class="stat-card">
+                        <span>150+</span>
+                        Projects Done
+                    </div>
+                    <div class="stat-card">
+                        <span>50+</span>
+                        Awards Won
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive digital solutions tailored for your success.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>Branding</h3>
+                    <p>Complete brand strategy and visual identity design that makes your business stand out in the market. We create memorable brand experiences.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>Web Design</h3>
+                    <p>Custom websites and web applications built with modern technologies. Responsive, fast, and optimized for all devices.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3>Mobile Apps</h3>
+                    <p>Native iOS & Android applications with seamless user experiences. From concept to launch, we handle it all.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📈</div>
+                    <h3>Digital Marketing</h3>
+                    <p>SEO, PPC, and growth strategies to boost your online presence. Data-driven campaigns that deliver real results.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎯</div>
+                    <h3>Strategy</h3>
+                    <p>Digital transformation and business strategy consulting. We help you navigate the digital landscape.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <h3>Support</h3>
+                    <p>Ongoing maintenance and support services. We're here to help your business grow and succeed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Work</h2>
+                <p class="section-subtitle">Explore our best projects showcasing our expertise and creativity.</p>
+            </div>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="mobile">Mobile</button>
+            </div>
+            <div class="portfolio-grid">
+                <!-- Portfolio Item 1 -->
+                <div class="portfolio-item" data-category="branding">
+                    <img src="https://images.unsplash.com/photo-1558618047-3c8c76fdd9e4?w=800&h=600&fit=crop" alt="TechCorp Brand Identity">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>TechCorp Brand</h3>
+                            <p>Brand Identity & Visual Design</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 2 -->
+                <div class="portfolio-item" data-category="web">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop" alt="FashionVerse E-commerce Website">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>FashionVerse</h3>
+                            <p>E-commerce Website</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 3 -->
+                <div class="portfolio-item" data-category="mobile">
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&h=600&fit=crop" alt="FitTrack Pro Fitness App">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>FitTrack Pro</h3>
+                            <p>Fitness Mobile App</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 4 -->
+                <div class="portfolio-item" data-category="branding">
+                    <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=800&h=600&fit=crop" alt="QuickBite Food Brand">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>QuickBite</h3>
+                            <p>Food Brand Identity</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 5 -->
+                <div class="portfolio-item" data-category="web">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop" alt="Analytics Pro Dashboard">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Analytics Pro</h3>
+                            <p>SaaS Dashboard Design</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 6 -->
+                <div class="portfolio-item" data-category="mobile">
+                    <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&h=600&fit=crop" alt="SocialConnect App">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>SocialConnect</h3>
+                            <p>Social Networking App</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 7 -->
+                <div class="portfolio-item" data-category="branding">
+                    <img src="https://images.unsplash.com/photo-1634942537034-2531766767d1?w=800&h=600&fit=crop" alt="GreenLeaf Organic Brand">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>GreenLeaf Organic</h3>
+                            <p>Organic Brand Design</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 8 -->
+                <div class="portfolio-item" data-category="web">
+                    <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=800&h=600&fit=crop" alt="Travel Explorer Website">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>Travel Explorer</h3>
+                            <p>Travel Booking Platform</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Item 9 -->
+                <div class="portfolio-item" data-category="mobile">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800&h=600&fit=crop" alt="FinanceTrack App">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <h3>FinanceTrack</h3>
+                            <p>Finance Management App</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Team</h2>
+                <p class="section-subtitle">Meet the talented people behind Redox Agency.</p>
+            </div>
+            <div class="team-grid">
+                <!-- Team Member 1 -->
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop" alt="John Doe - Creative Director">
+                    <h3>John Doe</h3>
+                    <p>Creative Director</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop" alt="Jane Smith - Lead Designer">
+                    <h3>Jane Smith</h3>
+                    <p>Lead Designer</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Behance"><i class="fab fa-behance"></i></a>
+                    </div>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop" alt="Mike Johnson - Lead Developer">
+                    <h3>Mike Johnson</h3>
+                    <p>Lead Developer</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <!-- Team Member 4 -->
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop" alt="Sarah Williams - Marketing Manager">
+                    <h3>Sarah Williams</h3>
+                    <p>Marketing Manager</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Pricing Plans</h2>
+                <p class="section-subtitle">Choose the perfect plan for your business needs.</p>
+            </div>
+            <div class="pricing-grid">
+                <!-- Starter Plan -->
+                <div class="pricing-card">
+                    <h3>Starter</h3>
+                    <div class="price">$999</div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Logo Design</li>
+                        <li><i class="fas fa-check"></i> 5 Page Website</li>
+                        <li><i class="fas fa-check"></i> Basic SEO</li>
+                        <li><i class="fas fa-check"></i> Responsive Design</li>
+                        <li><i class="fas fa-check"></i> 1 Month Support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Choose Plan</a>
+                </div>
+
+                <!-- Business Plan (Popular) -->
+                <div class="pricing-card popular">
+                    <span class="popular-label">Popular</span>
+                    <h3>Business</h3>
+                    <div class="price">$2999</div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Full Branding Package</li>
+                        <li><i class="fas fa-check"></i> 15 Page Website</li>
+                        <li><i class="fas fa-check"></i> E-commerce Setup</li>
+                        <li><i class="fas fa-check"></i> Advanced SEO</li>
+                        <li><i class="fas fa-check"></i> Marketing Strategy</li>
+                        <li><i class="fas fa-check"></i> 6 Month Support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Choose Plan</a>
+                </div>
+
+                <!-- Enterprise Plan -->
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">$5999</div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Complete Digital Solution</li>
+                        <li><i class="fas fa-check"></i> Custom App Development</li>
+                        <li><i class="fas fa-check"></i> Unlimited Pages</li>
+                        <li><i class="fas fa-check"></i> Premium SEO</li>
+                        <li><i class="fas fa-check"></i> Ongoing Support</li>
+                        <li><i class="fas fa-check"></i> Dedicated Team</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Choose Plan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" style="color: white;">What Clients Say</h2>
+                <p class="section-subtitle" style="color: rgba(255, 255, 255, 0.8);">Don't just take our word for it - hear from our satisfied clients.</p>
+            </div>
+            <div class="swiper testimonial-swiper">
+                <div class="swiper-wrapper">
+                    <!-- Testimonial 1 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial">
+                            <div class="stars">★★★★★</div>
+                            <p>"Redox completely transformed our brand identity. Their attention to detail and creative approach exceeded all our expectations. Highly recommended!"</p>
+                            <h4>Sarah Chen</h4>
+                            <span>CEO, TechCorp</span>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial">
+                            <div class="stars">★★★★★</div>
+                            <p>"Outstanding results and exceptional service. The team delivered our e-commerce platform ahead of schedule and it's performing beyond expectations."</p>
+                            <h4>Michael Brown</h4>
+                            <span>Founder, QuickBite</span>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial">
+                            <div class="stars">★★★★★</div>
+                            <p>"Best agency we've worked with. Professional, creative, and always available to help. Our website traffic increased by 300% after their SEO work!"</p>
+                            <h4>Emily Davis</h4>
+                            <span>Marketing Director, FashionVerse</span>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 4 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial">
+                            <div class="stars">★★★★★</div>
+                            <p>"The mobile app they developed for us is stunning and intuitive. Our users love it and we've seen a significant increase in engagement."</p>
+                            <h4>David Kumar</h4>
+                            <span>Product Manager, FitTrack</span>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 5 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial">
+                            <div class="stars">★★★★★</div>
+                            <p>"Working with Redox was a game-changer for our business. They understood our vision and brought it to life beautifully."</p>
+                            <h4>Lisa Anderson</h4>
+                            <span>Founder, GreenLeaf Organic</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's discuss your next project and bring your vision to life.</p>
+            </div>
+            <div class="contact-wrapper">
+                <!-- Contact Form -->
+                <form class="contact-form" id="contactForm">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <input type="text" name="subject" placeholder="Subject" required>
+                    <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Hyderabad, Telangana, India</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hello@redoxagency.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 12345 67890</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Business Hours</h4>
+                            <p>Mon - Fri: 9:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer Brand -->
+                <div class="footer-brand">
+                    <a href="#home" class="logo">Redox</a>
+                    <p>Creative agency crafting exceptional digital experiences for forward-thinking brands. Let's build something amazing together.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#team">Our Team</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services Links -->
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Web Design</a></li>
+                        <li><a href="#services">Branding</a></li>
+                        <li><a href="#services">Mobile Apps</a></li>
+                        <li><a href="#services">Digital Marketing</a></li>
+                        <li><a href="#services">Strategy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 Redox Agency. All rights reserved. | Made with ❤️ in Hyderabad, India</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
